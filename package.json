@@ -17,7 +17,7 @@
     "react-youtube": "^10.1.0"
   },
   "devDependencies": {
-    "@netlify/vite-plugin": "^3.0.1",
+    "@netlify/vite-plugin": "^3.2.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19",
     "@types/react-dom": "^19",
